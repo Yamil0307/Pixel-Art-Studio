@@ -1,0 +1,568 @@
+/* 
+**Primario:** `#F97316` (Naranja vibrante)
+**Secundario:** `#18181B` (Zinc oscuro)
+**Acento:** `#EAB308` (Amarillo dorado)
+**Neutro Oscuro:** `#27272A` (Zinc medio)
+**Neutro Claro:** `#F4F4F5` (Zinc claro) 
+
+## **Tipografía:**
+- **Headings:** Oswald (sans-serif, bold y moderna)
+- **Body:** Poppins (sans-serif, limpia y legible)
+*/
+
+:root {
+  --primary: #f97316; /* naranja vibrante */
+  --white: #ffffff;
+}
+
+/* Reset básico */
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  color: var(--white);
+  background: #fff;
+}
+
+/* Toggle (esquina superior izquierda) */
+.menu-toggle {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 1002;
+  background: var(--white);
+  border: 2px solid var(--primary);
+  color: var(--primary);
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.menu {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  pointer-events: none;
+}
+
+.menu .menu-panel {
+  background: var(--primary);
+  width: 260px;
+  height: 100vh;
+  padding: 64px 20px 20px;
+  transform: translateX(-100%);
+  transition: transform 0.28s ease;
+  pointer-events: auto;
+}
+
+.menu .menu-nav .menu-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.menu .menu-nav a {
+  display: block;
+  padding: 12px 8px;
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 6px;
+}
+.menu .menu-nav a:focus,
+.menu .menu-nav a:hover {
+  background: rgba(255, 255, 255, 0.08);
+  outline: none;
+}
+
+/* Open state */
+.menu.open {
+  pointer-events: auto;
+}
+.menu.open .menu-panel {
+  transform: translateX(0);
+}
+
+/* Desktop layout: keep sidebar visible at left */
+@media (min-width: 900px) {
+  .menu {
+    position: static; /* Elimina el overlay */
+    pointer-events: auto;
+    width: 220px;
+  }
+  .menu .menu-panel {
+    transform: none;
+    position: fixed;
+    left: 0;
+    top: 0;
+    height: 100vh;
+    width: 220px;
+    max-width: none;
+    padding: 28px 18px;
+  }
+  .menu-toggle {
+    display: none !important;
+  }
+  .site-main {
+    margin-left: 220px;
+    padding: 28px;
+  }
+}
+
+/* When menu is hidden on desktop, still keep layout stable */
+.site-main {
+  padding: 0;
+}
+
+.site-main section {
+  margin-bottom: 40px;
+  color: #222;
+}
+
+/* Inicio - Section */
+
+#inicio {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("media/professional-photographer.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  color: white;
+  height: 400px;
+  margin: 0;
+}
+
+.texto {
+  padding-bottom: 30px;
+}
+
+.texto h1 {
+  font-size: 2.6em;
+  font-weight: 900;
+}
+
+.texto span {
+  color: #f97316;
+}
+
+.texto p {
+  font-size: 1.3em;
+}
+
+.texto a {
+  padding: 8px 15px;
+  font-weight: 700;
+  margin-right: 10px;
+  text-decoration: none;
+}
+
+.btn-portfolio {
+  background-color: #f97316;
+  color: white;
+  border: none;
+}
+
+.btn-portfolio:hover {
+  background-color: #ef8439;
+}
+
+.btn-contacto {
+  color: white;
+  background: scroll;
+  border: 1px solid white;
+}
+
+.btn-contacto:hover {
+  background-color: white;
+  color: black;
+}
+
+/* Sobre - Mi - Section */
+
+#sobre-mi {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  padding: 40px 15px;
+  background-color: #27272a;
+  margin: 0;
+}
+
+.colum-izquierda h2 {
+  color: #f97316;
+  font-size: 3em;
+  margin: 0;
+}
+
+.colum-izquierda p {
+  text-align: justify;
+  margin-bottom: 30px;
+  color: #f4f4f5;
+  font-size: 1.1em;
+}
+
+.numeros {
+  display: flex;
+  justify-content: space-around;
+}
+
+.numeros span {
+  color: #f97316;
+  font-size: 1.5em;
+  font-weight: 800;
+}
+
+.colum-derecha {
+  color: #f4f4f5;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("media/professional-photographer-portrait.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-radius: 15px;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.colum-derecha h3 {
+  font-size: 2em;
+}
+
+.colum-derecha p {
+  font-size: 1.1em;
+}
+
+/* Versión escritorio - Sobre mí (2 columnas) */
+@media (min-width: 900px) {
+  #sobre-mi {
+    flex-direction: row;
+    gap: 40px;
+    padding: 60px;
+    text-align: left;
+  }
+
+  .colum-izquierda {
+    flex: 1;
+    padding-right: 20px;
+  }
+
+  .colum-derecha {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background: scroll;
+  }
+
+  .colum-derecha .img-container {
+    background-image: url("media/professional-photographer-portrait.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 300px;
+    border-radius: 12px;
+  }
+
+  .filosofia {
+    background-color: var(--primary);
+    padding: 25px;
+    border-radius: 12px;
+    color: white;
+  }
+
+  .colum-derecha h3 {
+    font-size: 1.8em;
+    margin-top: 0;
+  }
+
+  .colum-derecha p {
+    font-size: 1em;
+    line-height: 1.6;
+  }
+}
+
+/* Portfolio - Section */
+
+#portfolio {
+  padding: 40px 45px;
+  background-color: #1b1b1d;
+  margin: 0;
+}
+
+#portfolio h2 {
+  color: #f97316;
+  font-size: 2.5em;
+  font-weight: 800;
+  padding: 40px;
+  text-align: center;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* Tres columnas de igual tamaño */
+  gap: 15px; /* Espacio entre las celdas */
+}
+
+.grid-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ajusta la imagen para cubrir el área sin distorsionarse */
+  display: block;
+  border-radius: 15px;
+}
+
+/* Diseño responsive para pantallas más pequeñas */
+@media (max-width: 768px) {
+  .portfolio-grid {
+    grid-template-columns: repeat(2, 1fr); /* Dos columnas en tablets */
+  }
+}
+
+@media (max-width: 576px) {
+  .portfolio-grid {
+    grid-template-columns: 1fr; /* Una sola columna en móviles */
+  }
+}
+
+/* Servicios - Section */
+
+#servicios {
+  background-color: #27272a;
+  padding: 40px 40px;
+  margin: 0;
+}
+
+#servicios h2 {
+  color: #f97316;
+  font-size: 2.5em;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.servicios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.servicio-card {
+  background-color: #3f3f46;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.servicio-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Encabezado de tarjeta (nombre + precio) */
+.servicio-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #52525b;
+  padding-bottom: 10px;
+}
+
+.servicio-header h3 {
+  color: #f4f4f5;
+  margin: 0;
+  font-size: 1.3em;
+}
+
+.precio {
+  color: #eab308;
+  font-weight: bold;
+  font-size: 1.1em;
+}
+
+.servicio-lista {
+  color: #d4d4d8;
+  padding-left: 20px;
+  margin: 15px 0;
+}
+
+.servicio-lista li {
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+.btn-contratar {
+  width: 100%;
+  padding: 10px;
+  background-color: #f97316;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-contratar:hover {
+  background-color: #ea580c;
+}
+
+/* Responsive para pantallas pequeñas */
+@media (max-width: 768px) {
+  .servicios-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Contacto - Section */
+
+#contacto {
+  background-color: #27272a;
+  padding: 60px 20px;
+  color: #f4f4f5;
+  margin: 0 0;
+}
+
+.contacto-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Dos columnas iguales */
+  gap: 40px;
+}
+
+/* Columna de información */
+.contacto-info h2 {
+  color: #f97316;
+  font-size: 3em;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.intro {
+  font-size: 1.1em;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+.detalles-contacto {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 25px;
+}
+
+.contacto-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.contacto-item .emoji {
+  font-size: 1.8em;
+  margin-top: 3px;
+}
+
+.contacto-item h3 {
+  color: #eab308;
+  margin: 0 0 5px 0;
+  font-size: 1.2em;
+}
+
+.contacto-item p {
+  font-size: 1.5em;
+  margin: 0;
+  line-height: 1.5;
+  opacity: 0.9;
+}
+
+/* Formulario */
+.contacto-form {
+  background-color: #3f3f46;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #f4f4f5;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #52525b;
+  border-radius: 8px;
+  background-color: #52525b;
+  color: #f4f4f5;
+  font-family: "Poppins", sans-serif;
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #f97316;
+}
+
+.form-group select {
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23f4f4f5'%3e%3cpath d='M7 10l5 5 5-5z'/%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 15px center;
+  background-size: 20px;
+}
+
+.btn-enviar {
+  width: 100%;
+  padding: 14px;
+  background-color: #f97316;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn-enviar:hover {
+  background-color: #e06512;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contacto-container {
+    grid-template-columns: 1fr;
+  }
+
+  .contacto-form {
+    padding: 25px;
+  }
+}

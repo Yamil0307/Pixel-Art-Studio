@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pixel Art Studio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body></body>
+</html>
+<button
+  id="menu-toggle"
+  class="menu-toggle"
+  aria-controls="primary-menu"
+  aria-expanded="false"
+  aria-label="Abrir menú"
+>
+  ☰
+</button>
+
+<div id="primary-menu" class="menu" aria-hidden="true">
+  <div class="menu-panel" role="dialog" aria-label="Navegación principal">
+    <nav class="menu-nav">
+      <ul class="menu-list">
+        <li><a href="#inicio">🏠 Inicio</a></li>
+        <li><a href="#sobre-mi">👤 Sobre mi</a></li>
+        <li><a href="#portfolio">📷 Portfolio</a></li>
+        <li><a href="#servicios">🛠️ Servicios</a></li>
+        <li><a href="#contacto">📞 Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+
+<main class="site-main">
+  <section id="inicio">
+    <div class="texto">
+      <h1>PIXEL <span>STUDIO</span></h1>
+      <p>
+        Capturamos momentos únicos con una perspectiva artística y profesional.
+        Cada imagen cuenta una historia.
+      </p>
+      <a class="btn-portfolio" href="#portfolio">VER PORTFOLIO</a>
+      <a class="btn-contacto" href="#contacto">CONTACTAR</a>
+    </div>
+    <div class="img-container"></div>
+  </section>
+
+  <section id="sobre-mi">
+    <div class="colum-izquierda">
+      <h2>Sobre Mí</h2>
+      <p>
+        Soy un fotógrafo profesional con más de 8 años de experiencia capturando
+        momentos únicos y creando imágenes que trascienden el tiempo.
+      </p>
+      <p>
+        Mi enfoque combina técnica profesional con una visión artística única,
+        especializándome en retratos, bodas, moda y fotografía arquitectónica.
+      </p>
+      <p>
+        Cada proyecto es una nueva aventura donde busco contar historias
+        auténticas a través de mi lente.
+      </p>
+      <div class="numeros">
+        <div>
+          <span>500+</span>
+          <p>Proyectos</p>
+        </div>
+        <div>
+          <span>8</span>
+          <p>Años Exp.</p>
+        </div>
+        <div>
+          <span>50+</span>
+          <p>Premios</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="colum-derecha">
+      <div class="img-container"></div>
+      <div class="filosofia">
+        <h3>Mi Filosofía</h3>
+        <p>
+          "La fotografía es el arte de capturar no solo lo que vemos, sino lo
+          que sentimos en ese momento único e irrepetible."
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <h2>Mi Portfolio</h2>
+    <div class="portfolio-grid">
+      <div class="grid-item">
+        <img
+          src="media/professional-portrait.png"
+          alt="Imagen de portafolio 1"
+        />
+      </div>
+      <div class="grid-item">
+        <img
+          src="media/wedding-couple-outdoor.png"
+          alt="Imagen de portafolio 2"
+        />
+      </div>
+      <div class="grid-item">
+        <img
+          class="diferente"
+          src="media/fashion-model.png"
+          alt="Imagen de portafolio 3"
+        />
+      </div>
+      <div class="grid-item">
+        <img
+          src="media/serene-mountain-lake.png"
+          alt="Imagen de portafolio 4"
+        />
+      </div>
+      <div class="grid-item">
+        <img
+          src="media/architectural-building.png"
+          alt="Imagen de portafolio 5"
+        />
+      </div>
+      <div class="grid-item">
+        <img src="media/urban-street-scene.png" alt="Imagen de portafolio 6" />
+      </div>
+    </div>
+  </section>
+
+  <section id="servicios">
+    <h2>Servicios</h2>
+    <div class="servicios-grid">
+      <!-- Tarjeta 1 -->
+      <div class="servicio-card">
+        <div class="servicio-header">
+          <h3>📸 Sesión de Retratos</h3>
+          <span class="precio">$150 USD</span>
+        </div>
+        <ul class="servicio-lista">
+          <li>1 hora de sesión en estudio</li>
+          <li>10 fotos editadas profesionalmente</li>
+          <li>Entrega digital en alta resolución</li>
+        </ul>
+        <button class="btn-contratar">Contratar</button>
+      </div>
+
+      <!-- Tarjeta 2 -->
+      <div class="servicio-card">
+        <div class="servicio-header">
+          <h3>💍 Fotografía de Bodas</h3>
+          <span class="precio">$800 USD</span>
+        </div>
+        <ul class="servicio-lista">
+          <li>Cobertura completa (8 horas)</li>
+          <li>100+ fotos editadas</li>
+          <li>Álbum físico premium</li>
+        </ul>
+        <button class="btn-contratar">Contratar</button>
+      </div>
+
+      <!-- Tarjeta 3 -->
+      <div class="servicio-card">
+        <div class="servicio-header">
+          <h3>👗 Fotografía de Moda</h3>
+          <span class="precio">$300 USD</span>
+        </div>
+        <ul class="servicio-lista">
+          <li>Sesión en locación</li>
+          <li>20 fotos retocadas</li>
+          <li>Asesoría de styling</li>
+        </ul>
+        <button class="btn-contratar">Contratar</button>
+      </div>
+
+      <!-- Tarjeta 4 -->
+      <div class="servicio-card">
+        <div class="servicio-header">
+          <h3>🏢 Fotografía Arquitectónica</h3>
+          <span class="precio">$250 USD</span>
+        </div>
+        <ul class="servicio-lista">
+          <li>Fotografía interior/exterior</li>
+          <li>Edición profesional HDR</li>
+          <li>Entrega en 48 horas</li>
+        </ul>
+        <button class="btn-contratar">Contratar</button>
+      </div>
+
+      <!-- Tarjeta 5 -->
+      <div class="servicio-card">
+        <div class="servicio-header">
+          <h3>🌄 Fotografía de Paisajes</h3>
+          <span class="precio">$200 USD</span>
+        </div>
+        <ul class="servicio-lista">
+          <li>Medio día de sesión</li>
+          <li>15 fotos editadas</li>
+          <li>Versiones para redes sociales</li>
+        </ul>
+        <button class="btn-contratar">Contratar</button>
+      </div>
+
+      <!-- Tarjeta 6 -->
+      <div class="servicio-card">
+        <div class="servicio-header">
+          <h3>🎉 Eventos Corporativos</h3>
+          <span class="precio">$500 USD</span>
+        </div>
+        <ul class="servicio-lista">
+          <li>Cobertura de 5 horas</li>
+          <li>50+ fotos editadas</li>
+          <li>Galería online privada</li>
+        </ul>
+        <button class="btn-contratar">Contratar</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <section id="contacto">
+      <div class="contacto-container">
+        <!-- Columna izquierda: Información -->
+        <div class="contacto-info">
+          <h2>Contacto</h2>
+          <p class="intro">
+            Estoy aquí para hacer realidad tu visión. Cuéntame sobre tu proyecto
+            y trabajemos juntos para crear algo extraordinario.
+          </p>
+
+          <div class="detalles-contacto">
+            <div class="contacto-item">
+              <span class="emoji">📧</span>
+              <div>
+                <h3>Correo</h3>
+                <p>info@pixelstudio.com</p>
+              </div>
+            </div>
+
+            <div class="contacto-item">
+              <span class="emoji">📱</span>
+              <div>
+                <h3>Teléfono</h3>
+                <p>+34 123 456 789</p>
+              </div>
+            </div>
+
+            <div class="contacto-item">
+              <span class="emoji">📍</span>
+              <div>
+                <h3>Ubicación</h3>
+                <p>Calle Creatividad, 42<br />Barcelona, España</p>
+              </div>
+            </div>
+
+            <div class="contacto-item">
+              <span class="emoji">🕒</span>
+              <div>
+                <h3>Horarios</h3>
+                <p>Lunes a Viernes: 9:00 - 18:00<br />Sábados: 10:00 - 14:00</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna derecha: Formulario -->
+        <form class="contacto-form">
+          <div class="form-group">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" name="nombre" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+
+          <div class="form-group">
+            <label for="servicio">Tipo de servicio</label>
+            <select id="servicio" name="servicio" required>
+              <option value="" disabled selected>Selecciona una opción</option>
+              <option value="retratos">📸 Sesión de Retratos</option>
+              <option value="bodas">💍 Fotografía de Bodas</option>
+              <option value="moda">👗 Fotografía de Moda</option>
+              <option value="arquitectura">🏢 Fotografía Arquitectónica</option>
+              <option value="paisajes">🌄 Fotografía de Paisajes</option>
+              <option value="eventos">🎉 Eventos Corporativos</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="mensaje">Describe tu proyecto</label>
+            <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+          </div>
+
+          <button type="submit" class="btn-enviar">📤 Enviar mensaje</button>
+        </form>
+      </div>
+    </section>
+  </section>
+</main>
+
+<script src="script.js" defer></script>
